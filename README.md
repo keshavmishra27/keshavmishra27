@@ -1,39 +1,25 @@
-<p align="center">
-  <img
-    src="assets\keshav_retro_pixel_intro.gif"
-    alt="Keshav chilling in his coding workspace"
-    width="100%"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=keshavmishra27&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=keshavmishra27&mode=dark&v=2026-11-11" width="100%" alt="Kshu27's repositories as a metro map, one line per language" />
+</picture>
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-##  About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=keshavmishra27&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=keshavmishra27&mode=dark&v=2026-11-11" width="100%" alt="About Kshu27: Open-source maintainer" />
+</picture>
 
-### What I Do
-I'm an **AI/ML and Software Developer** focused on building
-intelligent applications, backend systems, and AI-powered automation.
+<a href="https://github.com/keshavmishra27/email-automation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=0&r=email-automation&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=0&r=email-automation&mode=dark&v=2026-11-11" width="49%" alt="email-automation: " /></picture></a> <a href="https://github.com/keshavmishra27/illitatre_helper"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=1&r=illitatre_helper&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=1&r=illitatre_helper&mode=dark&v=2026-11-11" width="49%" alt="illitatre_helper: " /></picture></a>
+<a href="https://github.com/keshavmishra27/InsightForge"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=2&r=InsightForge&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=2&r=InsightForge&mode=dark&v=2026-11-11" width="49%" alt="InsightForge: " /></picture></a> <a href="https://github.com/keshavmishra27/git-commands"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=3&r=git-commands&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=keshavmishra27&i=3&r=git-commands&mode=dark&v=2026-11-11" width="49%" alt="git-commands: " /></picture></a>
 
-I work across the development lifecycle, from designing model
-and agent workflows to building APIs and integrating them into
-usable software.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=keshavmishra27&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=keshavmishra27&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, TypeScript, HTML, CSS, JavaScript, MDX" />
+</picture>
 
-### Why Work With Me?
-I combine AI experimentation with practical software engineering.
-I enjoy breaking down complex problems, building modular solutions,
-integrating different technologies, and iterating until the system
-works as intended.
-
-My focus is not just on making a model or prototype work, but on
-turning ideas into software that people can actually use.
-
-**Core Toolkit:** Python · FastAPI · SQL · Machine Learning ·
-LLMs · Agentic AI · Git/GitHub · Flutter
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/keshavmishra27/keshavmishra27/activity-assets/activity-365d.svg"
-    alt="GitHub contribution activity over the last 365 days"
-    width="100%"
-  />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=keshavmishra27&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=keshavmishra27&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
